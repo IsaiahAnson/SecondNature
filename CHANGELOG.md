@@ -2,6 +2,17 @@
 
 Second Nature is one HTML file, so each entry here is one new version of that file. Versions are the ones the app shows in its footer.
 
+## 2026-11-02 — Recall and chunks only
+- The Quests page and the whole quest game are gone: daily quests, runs, fuel, streaks, XP, ranks, medals, trails, the character card, days, habits and checklists.
+- Pip, the companion bunny, is gone, along with the Snowball (the Starter page and the Motivation page) and the Focus pages (My day, Focus room and Toolkit).
+- The Today menu is gone. The bar now holds Recall and the Learn menu (Capture, Collection, Traits, Progress, Method).
+- Recall is now the first item on the bar and the page the app opens on.
+- The strip at the top now shows two cards: what is due for recall, and your recalls on each of the last seven days.
+- Fixed: Recall no longer stops with an error when a due chunk has no gist or picture yet.
+- The page loads one font stylesheet instead of two.
+- Traits works without quests: moments, Did it / Missed it, the weekly automaticity check, the six-week review and graduation. It no longer links to quests or shows practices on a board.
+- Saved data is untouched: old quest data sits unused in the database, nothing is deleted, and backups still restore.
+
 ## 2026-10-16 — a shorter menu bar
 - The top bar now has three items: Today (My day, Quests, Starter, Focus room, Toolkit, Motivation), Recall with its due count, and Learn (Capture, Collection, Traits, Progress, Method). Every page is still there; only where it sits in the menu changed.
 - A small dot on Today or Learn means something inside wants your attention.
@@ -25,7 +36,7 @@ Second Nature is one HTML file, so each entry here is one new version of that fi
 - If-then plans read typed times either way ("14:30" or "2:30 pm"), and show them as "2:30 PM".
 
 ## 2026-09-29 — Focus: a daily plan, a focus room and a toolkit
-A new Focus group in the tab bar, built on research about motivation, attention and time, including studies of ADHD. Every step and tool shows how solid its evidence is (68 findings, each with an honest grade), and tapping a grade shows what the studies found and what they don't show.
+A new Focus group in the tab bar, built on research about motivation, attention and time. Every step and tool shows how solid its evidence is (68 findings, each with an honest grade), and tapping a grade shows what the studies found and what they don't show.
 - My day: one card that always shows the next step, with one big Start button and Smaller, Later and Skip. Every step has a smaller version that counts in full. The day adapts to your fuel (Low, Some, Full) and the time you get up: daylight, food, moving before your first focus block, your one thing and its first move, focus blocks, a walk after lunch, a short block of dull jobs, recall, an evening shutdown that writes tomorrow's first step, and a wind-down. Steps you do elsewhere (a Starter push, a walk quest, a recall) tick themselves.
 - Focus room: a gently moving scene you can change (eight of them), a mixer of twelve ambient sounds made in the browser (rain, fire, stream, brown noise and more) with presets and saved mixes, a big timer with Sprint, Short, Long and Flow modes, break cards that suggest a quick move, Pip working beside you, a place to park stray thoughts, stats with a heatmap, and a full-screen focus view. Sound is off until you turn it on. Calm motion shows a still scene.
 - Toolkit: 21 tools you tap and do, grouped by what's happening (can't start, drifting, time slipping, head too full, feeling bad, can't stop, can't sleep): a two-minute start, a task slicer, if-then plans, want and should pairs, a prize shelf, move now, time guessing, a brain dump and more, plus myth cards and the full evidence library.

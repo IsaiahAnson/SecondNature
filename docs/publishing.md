@@ -13,7 +13,7 @@ Second Nature runs on its own from a file, but it is at its best published as a 
 
 | Capability | Used for | Without it |
 |---|---|---|
-| `db` | All your chunks, quests, days, chapters and settings, kept in the artifact's database. | The page saves to the browser you're using, and only there. |
+| `db` | All your chunks, traits and settings, kept in the artifact's database. | The page saves to the browser you're using, and only there. |
 | `user` | Your private folder in the database. A recall session you leave part-way is saved there so another device can pick it up. | The paused session is kept on the device only. |
 | `sample` | On Recall, "Check my answer" sends what you typed plus your notes to Claude and shows a short check. Uses your own Claude usage; asks once per page load. | The button is hidden. |
 | `downloads` | The backup buttons at the bottom of Recall. | The buttons are hidden inside an artifact (in a plain browser tab they still work). |
@@ -24,8 +24,10 @@ Everything is stored as small JSON documents:
 
 - `chunks/<id>` — one document per chunk, including its practice cards and links to other chunks.
 - `inbox/<id>` — captured ideas not yet turned into chunks.
-- `quests`, `events`, `days`, `runs`, `chapters`, `bosses`, `items`, `expeditions`, `traits` — the quests game.
-- `meta/<name>` — small settings documents (your character's name, what has been seeded).
+- `traits` — the traits you are practising.
+- `meta/<name>` — small settings documents (what has been seeded, for example).
 - `data/users/<you>/recall` — the paused recall session, private to you.
+
+Documents left by features that earlier versions had stay in the database untouched, and the app no longer reads them.
 
 Claude can read and write these documents for you from a conversation (for example, to import chunks in bulk), and the JSON backup from the Recall page holds the chunks and inbox.

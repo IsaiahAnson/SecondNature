@@ -53,11 +53,8 @@ Nothing leaves the page unless you publish it as an artifact, in which case your
 
 ## Contributing
 
-Issues and pull requests are welcome. Keep changes small and self-contained, and check the page still opens on its own (no artifact) after your change.
+Issues and pull requests are welcome; anything you send is shared under the same licence. Keep changes small and self-contained, and check the page still opens on its own (no artifact) after your change.
 
 ## License
 
-Copyright (c) 2026 Isaiah Anson. All rights reserved. You may use the released software for
-personal, non-commercial use; copying, modifying or redistributing it requires written
-permission. See [LICENSE](LICENSE).
-
+[PolyForm Noncommercial 1.0.0](LICENSE). You can use, change and share Second Nature for free, for any purpose that does not make money. Selling it, or using it in paid work, needs my written permission.

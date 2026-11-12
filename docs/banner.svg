@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-label="Second Nature, a learning app by Isaiah Anson. Build chunks, recall them, make them habits. One HTML file, No build step, Runs as a Claude artifact.">
+<title>Second Nature, a learning app by Isaiah Anson. Build chunks, recall them, make them habits. One HTML file, No build step, Runs as a Claude artifact.</title>
+<style>
+@keyframes in{from{opacity:0}to{opacity:1}}
+@keyframes lit{from{opacity:.3}to{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@keyframes pulse{0%,100%{opacity:.5}50%{opacity:1}}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.in{animation:in .45s ease both}
+.lit{animation:lit .45s ease both}
+.chip{animation:rise .5s ease 1.9s both}
+.halo{animation:pulse 3.4s ease-in-out infinite}
+.beat{animation:pulse 2.4s ease-in-out infinite}
+.grow{transform-box:fill-box;transform-origin:0 50%;animation:grow .7s cubic-bezier(.3,.7,.2,1) both}
+@media (prefers-reduced-motion:reduce){.in,.lit,.chip,.halo,.beat,.grow{animation:none}}
+</style>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08070d"/><stop offset="0.55" stop-color="#110e1f"/><stop offset="1" stop-color="#1c1436"/></linearGradient>
+<linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6D5CFF"/><stop offset="1" stop-color="#F472B6"/></linearGradient>
+<radialGradient id="g1" cx="88" cy="86" r="330" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#B061FF" stop-opacity="0.2"/><stop offset="1" stop-color="#B061FF" stop-opacity="0"/></radialGradient>
+<radialGradient id="g2" cx="900" cy="340" r="340" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F472B6" stop-opacity="0.3"/><stop offset="1" stop-color="#F472B6" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo" cx="88" cy="86" r="62" gradientUnits="userSpaceOnUse"><stop offset="0.45" stop-color="#B061FF" stop-opacity="0.42"/><stop offset="1" stop-color="#B061FF" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.5"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0.35" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.2"/></linearGradient>
+<mask id="m"><rect width="960" height="320" fill="url(#fade)"/></mask>
+<clipPath id="clip"><rect width="960" height="320" rx="20"/></clipPath>
+
+</defs>
+<g clip-path="url(#clip)">
+<rect width="960" height="320" fill="url(#bg)"/>
+<rect width="960" height="320" fill="url(#dots)" mask="url(#m)"/>
+<rect width="960" height="320" fill="url(#g1)"/>
+<rect width="960" height="320" fill="url(#g2)"/>
+</g>
+<rect x="0.5" y="0.5" width="959" height="319" rx="19.5" fill="none" stroke="#ffffff" stroke-opacity="0.1"/>
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<circle class="halo" cx="88" cy="86" r="62" fill="url(#halo)"/>
+<rect x="56" y="54" width="64" height="64" rx="16" fill="url(#tile)" stroke="#B061FF" stroke-opacity="0.5" stroke-width="1.5"/><g fill="none" stroke="#B061FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M88 73.5 L100.5 86 L88 98.5 L75.5 86 Z M88 73.5 V98.5 M75.5 86 H100.5" stroke="#0A0A0E" stroke-opacity="0.6" stroke-width="1.6"/><circle cx="88" cy="73.5" r="3.9" fill="#0A0A0E" stroke="none"/><circle cx="100.5" cy="86" r="3.9" fill="#0A0A0E" stroke="none"/><circle cx="88" cy="98.5" r="3.9" fill="#0A0A0E" stroke="none"/><circle cx="75.5" cy="86" r="3.9" fill="#0A0A0E" stroke="none"/></g>
+<text x="137" y="82" font-size="12.5" font-weight="700" letter-spacing="2.2" fill="#B061FF">LEARNING APP</text>
+<text x="137" y="104" font-size="14" fill="#9ea6ba">by Isaiah Anson</text>
+<text x="55" y="182" font-size="46" font-weight="700" letter-spacing="-0.6" fill="#f4f6fb">Second Nature</text>
+<text x="57" y="217" font-size="20" fill="#d3d8e6">Build chunks, recall them, make them habits.</text>
+<rect x="56.5" y="242.5" width="113" height="25" rx="12.5" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.18"/><text x="113" y="259.3" font-size="13" fill="#d3d8e6" text-anchor="middle">One HTML file</text>
+<rect x="178.5" y="242.5" width="109" height="25" rx="12.5" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.18"/><text x="233" y="259.3" font-size="13" fill="#d3d8e6" text-anchor="middle">No build step</text>
+<rect x="296.5" y="242.5" width="171" height="25" rx="12.5" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.18"/><text x="382" y="259.3" font-size="13" fill="#d3d8e6" text-anchor="middle">Runs as a Claude artifact</text>
+<rect x="600" y="42" width="312" height="236" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.13"/>
+<text x="618" y="66" font-size="13.5" fill="#9ea6ba">Review gaps, in days</text>
+<text x="894" y="66" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#7b8398" text-anchor="end">now on 9</text>
+<path d="M600 80 H912" stroke="#ffffff" stroke-opacity="0.1"/>
+<g class="in" style="animation-delay:0.40s"><rect x="618.5" y="92.5" width="33" height="23" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16"/><text x="635" y="108.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#9ea6ba" text-anchor="middle">1</text></g>
+<g class="in" style="animation-delay:0.48s"><rect x="658.8" y="92.5" width="33" height="23" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16"/><text x="675.3" y="108.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#9ea6ba" text-anchor="middle">2</text></g>
+<g class="in" style="animation-delay:0.56s"><rect x="699.1" y="92.5" width="33" height="23" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16"/><text x="715.6" y="108.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#9ea6ba" text-anchor="middle">4</text></g>
+<g class="in" style="animation-delay:0.64s"><rect x="739.4" y="92.5" width="33" height="23" rx="6" fill="#B061FF" fill-opacity="0.22" stroke="#B061FF" stroke-opacity="0.8"/><text x="755.9" y="108.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f4f6fb" text-anchor="middle">9</text></g>
+<g class="in" style="animation-delay:0.72s"><rect x="779.7" y="92.5" width="33" height="23" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16"/><text x="796.2" y="108.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#9ea6ba" text-anchor="middle">19</text></g>
+<g class="in" style="animation-delay:0.80s"><rect x="820" y="92.5" width="33" height="23" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16"/><text x="836.5" y="108.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#9ea6ba" text-anchor="middle">55</text></g>
+<g class="in" style="animation-delay:0.88s"><rect x="860.3" y="92.5" width="33" height="23" rx="6" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16"/><text x="876.8" y="108.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#9ea6ba" text-anchor="middle">180</text></g>
+<path d="M616 130 H896" stroke="#ffffff" stroke-opacity="0.05"/>
+<g class="in" style="animation-delay:1.10s"><circle cx="796.2" cy="122.5" r="2.6" fill="#57D98A"/><circle cx="623" cy="145" r="4" fill="#57D98A"/><text x="636" y="150" font-size="13.5" font-weight="600" fill="#f4f6fb">Cold</text><text x="724" y="150" font-size="13.5" fill="#d3d8e6">next gap</text><path d="M861 145.5 h9.5 M867 142 l3.5 3.5 l-3.5 3.5" fill="none" stroke="#57D98A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="878" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#57D98A">19</text></g>
+<path d="M616 160 H896" stroke="#ffffff" stroke-opacity="0.05"/>
+<g class="in" style="animation-delay:1.35s"><circle cx="755.9" cy="122.5" r="2.6" fill="#8B7BFF"/><circle cx="623" cy="175" r="4" fill="#8B7BFF"/><text x="636" y="180" font-size="13.5" font-weight="600" fill="#f4f6fb">Mostly</text><text x="724" y="180" font-size="13.5" fill="#d3d8e6">keeps its gap</text><path d="M861 175.5 h9.5 M867 172 l3.5 3.5 l-3.5 3.5" fill="none" stroke="#8B7BFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="878" y="180" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#8B7BFF">9</text></g>
+<path d="M616 190 H896" stroke="#ffffff" stroke-opacity="0.05"/>
+<g class="in" style="animation-delay:1.60s"><circle cx="715.6" cy="122.5" r="2.6" fill="#F2B44E"/><circle cx="623" cy="205" r="4" fill="#F2B44E"/><text x="636" y="210" font-size="13.5" font-weight="600" fill="#f4f6fb">Fragments</text><text x="724" y="210" font-size="13.5" fill="#d3d8e6">back one gap</text><path d="M861 205.5 h9.5 M867 202 l3.5 3.5 l-3.5 3.5" fill="none" stroke="#F2B44E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="878" y="210" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#F2B44E">4</text></g>
+<path d="M616 220 H896" stroke="#ffffff" stroke-opacity="0.05"/>
+<g class="in" style="animation-delay:1.85s"><circle cx="635" cy="122.5" r="2.6" fill="#FF6B7E"/><circle cx="623" cy="235" r="4" fill="#FF6B7E"/><text x="636" y="240" font-size="13.5" font-weight="600" fill="#f4f6fb">Blank</text><text x="724" y="240" font-size="13.5" fill="#d3d8e6">back to one day</text><path d="M861 235.5 h9.5 M867 232 l3.5 3.5 l-3.5 3.5" fill="none" stroke="#FF6B7E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><text x="878" y="240" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" fill="#FF6B7E">1</text></g>
+<path d="M616 250 H896" stroke="#ffffff" stroke-opacity="0.05"/>
+<g class="in" style="animation-delay:2.20s"><text x="618" y="268.5" font-size="12" fill="#9ea6ba">Any miss is due again tomorrow.</text></g>
+</g>
+</svg>

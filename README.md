@@ -1,4 +1,4 @@
-# Second Nature
+<img src="https://raw.githubusercontent.com/IsaiahAnson/second-nature/main/docs/banner.svg" width="100%" alt="Second Nature, a learning app by Isaiah Anson. Build chunks, recall them, make them habits. One HTML file, No build step, Runs as a Claude artifact.">
 
 A single-file learning app: build **chunks** of what you learn, recall them on a spaced schedule, and turn what you know into habits.
 

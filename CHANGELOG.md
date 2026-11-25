@@ -1,6 +1,6 @@
 # Changelog
 
-Second Nature is one HTML file, so each entry here is one new version of that file. Versions are the ones the app shows in its footer.
+Second Nature is one HTML file, so each entry here is one new version of that file. Each entry is headed by its date. The app does not show a version number.
 
 ## 2026-11-02 — Recall and chunks only
 - The Quests page and the whole quest game are gone: daily quests, runs, fuel, streaks, XP, ranks, medals, trails, the character card, days, habits and checklists.

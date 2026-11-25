@@ -19,13 +19,15 @@ Everything is one HTML file (`second-nature.html`). Open it in a browser and it 
 | **Learn → Progress** | Does your confidence match your recall? What should you practise next? |
 | **Learn → Method** | The five-stage chunk system the app is built on, as an illustrated reference page: working memory, chunking, the two modes, the neuromodulators, procrastination, spacing and recall, with the research behind each. |
 
-Review gaps start at 1, 2, 4, 9, 19, 55 and 180 days. **Cold** moves a chunk to the next gap, **Fragments** steps back one, **Blank** starts again at one day, and **Mostly** holds the gap it's on. From there each chunk drifts to its own pace.
+Review gaps start at 1, 2, 4, 9, 19, 55 and 180 days. **Cold** moves a chunk to the next gap and **Mostly** keeps it on the gap it's on. **Fragments** steps it back one gap and **Blank** sends it back to the first; both come back tomorrow. From there each chunk drifts to its own pace.
 
 The app ships with nine starter chunks from *Learning How to Learn* (Barbara Oakley and Terrence Sejnowski), so Recall has something to do on day one. Delete them once you have your own.
 
 ## Run it
 
 **On its own.** Open `second-nature.html` in a browser. Everything is stored in that browser's local storage. The backup buttons at the bottom of Recall save and restore a JSON file, so you can move between browsers.
+
+Opened as a file, everything works except the Claude buttons (recall checks and suggestions) and syncing between devices; those need the artifact version. Backups work both ways: in a plain browser tab the browser saves the file, and inside an artifact the `downloads` capability does.
 
 **As a Claude artifact.** Publish the file as an artifact with these capabilities:
 

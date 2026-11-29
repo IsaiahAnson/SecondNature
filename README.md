@@ -51,7 +51,9 @@ The main script is written in plain ES5-style JavaScript with no framework: one 
 
 ## Privacy
 
-Nothing leaves the page unless you publish it as an artifact, in which case your data lives in that artifact's database under your Claude account. There is no analytics and no third-party script. The only outside request is the font stylesheet.
+- **As a file:** everything stays in that browser's local storage. The only outside request is the font stylesheet from Google Fonts. There is no analytics and no third-party script.
+- **As a Claude artifact:** your chunks and inbox live in the artifact's database, under the Claude account that published it. Everyone the artifact is shared with sees and can edit the same chunks; only the paused recall session in your `user` folder is yours alone. The publisher may be able to view and delete what is stored there, so share a copy only with people you'd show your notes to.
+- **Claude checks (`sample`):** when you reveal an answer you typed (12 characters or more), the page sends that answer and the chunk's notes to Claude to check it. Suggestions, chunk checks and wizard drafts send the text they work on. Claude handles it under Anthropic's terms. Publish without `sample` and nothing is sent to Claude.
 
 ## Contributing
 
